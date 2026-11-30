@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "75148425519",
+    "project_id": "lab-07-102673-servedesk",
+    "storage_bucket": "lab-07-102673-servedesk.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:75148425519:android:626bc9822c32a8315a49da",
+        "android_client_info": {
+          "package_name": "com.example.servedesk_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCPxY0_d8n4Z9WUgG4jFyafvFRywqg7mb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
